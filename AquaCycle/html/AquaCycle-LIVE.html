@@ -1,0 +1,90 @@
+﻿ <!doctype html>
+<html lang="de">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>AquaCycle</title>
+      <link rel="stylesheet" href="../css/AquaCycle-Live.css">
+      <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;600;700&display=swap" rel="stylesheet">
+      <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+     <link href="https://fonts.googleapis.com/css2?family=Exo+2&display=swap" rel="stylesheet">
+            <style>
+
+      td { padding: 8 px;}
+      .button {
+        background-color: #2f4468;
+        border: none;
+        color: white;
+        padding: 10px 20px;
+        text-align: center;
+        text-decoration: none;
+        display: inline-block;
+        font-size: 18px;
+        transition: 0.5s;
+          border-radius: 0.5em 0.5em 0.5em 0.5em;
+        cursor: pointer;
+        -webkit-touch-callout: none;
+        -webkit-user-select: none;
+        -khtml-user-select: none;
+        -moz-user-select: none;
+        -ms-user-select: none;
+        user-select: none;
+        -webkit-tap-highlight-color: rgba(0,0,0,0);
+      }
+                .button:hover {
+                    background-color: #009CEE;
+                }
+      .a {  width: auto ;
+        max-width: 100% ;
+        height: auto ;
+          margin-left: 1000px;
+          margin-top: -490px;
+      }
+        table {
+                    margin-top: 290px;
+                    margin-left: 250px;
+                }
+                iframe {
+                    margin-top: -300px;
+
+                    margin-left: 700px;
+                }
+    </style>
+    </head>
+    <body>
+
+      <section class = "header">
+          <nav>
+                 <img src="../bilder/AquaCycle-Logo.png">
+              <div class = "nav-links">
+              <ul>
+                  <li><a href="AquaCycle-Home.html">HOME</a></li>
+                  <li><a href="../php/AquaCycle-Statistiken.php">STATISTIKEN</a></li>
+                  <li><a href="../php/AquaCycle-Diagramm.php">DIAGRAMM</a></li>
+                  <li><a href="AquaCycle-LIVE.html">LIVE</a></li>
+                  </ul>
+              </div>
+          </nav>
+
+
+    <table>
+        <span class = "cam">
+      <tr><td colspan="3" align="center"><button class="button" onmousedown="toggleCheckbox('up');" ontouchstart="toggleCheckbox('up');">Oben</button></td></tr>
+      <tr><td align="center"><button class="button" onmousedown="toggleCheckbox('left');" ontouchstart="toggleCheckbox('left');">Links</button></td><td align="center"></td><td align="center"><button class="button" onmousedown="toggleCheckbox('right');" ontouchstart="toggleCheckbox('right');">Rechts</button></td></tr>
+      <tr><td colspan="3" align="center"><button class="button" onmousedown="toggleCheckbox('down');" ontouchstart="toggleCheckbox('down');">Unten</button></td></tr>                  </span>
+    </table>
+    <iframe src="http://1.1.1.1:81/stream" width="1024" height="768" name="iFrame" title="Das ist die ESP-CAM" frameborder="0"></iframe>
+      </section>
+
+   <script>
+   function toggleCheckbox(x) {
+     var xhr = new XMLHttpRequest();
+     xhr.open("GET", "http://1.1.1.1./action?go=" + x, true);
+     xhr.send();
+   }
+   window.onload = document.getElementById("photo").src = window.location.href.slice(0, -1) + "http://1.1.1.1./stream";
+  </script>
+    </body>
+</html>
