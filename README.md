@@ -1,1 +1,22 @@
+# 🌱 AquaCycle – Smart Aquarium System 🐠
+
+Ein automatisiertes Aquarium-System zur Überwachung und Verbesserung der Lebensbedingungen von Fischen und Pflanzen.
+
+### 🔧 Funktionen
+- 📊 Erfassung und Anzeige von Sensorwerten in Echtzeit
+- 🌡️ Überwachung von Temperatur, Wasserqualität und Feuchtigkeit
+- 💧 Automatisierte Pumpensteuerung
+- 🗄️ Speicherung der Messdaten in einer SQL-Datenbank
+- 🌐 Webinterface zur Visualisierung der Statistiken
+- 🖨️ 3D-gedrucktes Gehäuse zum Schutz der technischen Komponenten
+
+### 💻 Technologien
+- ESP32 / Arduino
+- HTML, CSS & JavaScript
+- PHP & MySQL
+- WLAN & Webserver
+- 3D-Druck
+
+🎯 **Ziel:** Die Aquarium- und Pflanzenpflege durch Automatisierung, digitale Überwachung und intelligente Datenauswertung einfacher und effizienter gestalten.
+
 <img width="394" height="217" alt="image" src="https://github.com/user-attachments/assets/e975b32f-b114-45b7-8aaf-65d4685cf139" />
