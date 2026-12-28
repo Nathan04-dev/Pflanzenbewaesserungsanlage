@@ -1,4 +1,3 @@
-<img width="1338" height="1176" alt="yo" src="https://github.com/user-attachments/assets/feb2360c-8751-40f1-8ebb-ab69105cfd6f" />
 # 🌱 AquaCycle – Smart Aquarium System 🐠
 
 Ein automatisiertes Aquarium-System zur Überwachung und Verbesserung der Lebensbedingungen von Fischen und Pflanzen.
