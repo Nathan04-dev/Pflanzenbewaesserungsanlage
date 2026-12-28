@@ -1,4 +1,4 @@
-# 🌱 AquaCycle – Smart Aquarium System 🐠
+# 🌱 PBA – Pflanzenbewässerungsanlage 🐠
 
 Ein automatisiertes Aquarium-System zur Überwachung und Verbesserung der Lebensbedingungen von Fischen und Pflanzen.
 
