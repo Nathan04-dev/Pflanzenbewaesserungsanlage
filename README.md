@@ -21,4 +21,5 @@ Ein automatisiertes Aquarium-System zur Überwachung und Verbesserung der Lebens
 
 <img width="394" height="217" alt="image" src="https://github.com/user-attachments/assets/e975b32f-b114-45b7-8aaf-65d4685cf139" />
 <img width="218" height="327" alt="image" src="https://github.com/user-attachments/assets/869d9d26-c466-409f-ae5b-e10d54945fec" />
+<img width="185" height="268" alt="image" src="https://github.com/user-attachments/assets/d64810d7-85c2-4378-b949-9924a2754183" />
 
